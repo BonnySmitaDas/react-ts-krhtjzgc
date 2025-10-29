@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  text-align: center;
+  padding: 20px;
+}
+textarea {
+  width: 80%;
+  height: 150px;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+button {
+  background: #fff;
+  color: #764ba2;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.output ul {
+  text-align: left;
+  list-style-type: none;
+}
+footer {
+  margin-top: 20px;
+  font-size: 14px;
+}
